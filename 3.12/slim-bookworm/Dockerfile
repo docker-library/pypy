@@ -18,24 +18,24 @@ ENV LANG C.UTF-8
 # ensure local pypy3 is preferred over distribution pypy3
 ENV PATH /opt/pypy/bin:$PATH
 
-# Python 3.12.15
-ENV PYPY_VERSION 8.0.1
+# Python 3.12.16
+ENV PYPY_VERSION 8.1.1
 
 RUN set -eux; \
 	\
 	dpkgArch="$(dpkg --print-architecture)"; \
 	case "${dpkgArch##*-}" in \
 		'amd64') \
-			url='https://downloads.python.org/pypy/pypy3.12-v8.0.1-linux64.tar.gz'; \
-			sha256='aeed27797777296d9c94e53bdfa608804696dbd4ff9f2213003cce064ee46ef8'; \
+			url='https://downloads.python.org/pypy/pypy3.12-v8.1.1-linux64.tar.gz'; \
+			sha256='19c877d8afcdf15bd7a05cb757ed7a8ad78a2f974cbbef942c3fc7b1c8586b99'; \
 			;; \
 		'arm64') \
-			url='https://downloads.python.org/pypy/pypy3.12-v8.0.1-aarch64.tar.gz'; \
-			sha256='4dd9611f782f0974ffd25b521120b4297049daec05a3cec5698dbc6022c74fb9'; \
+			url='https://downloads.python.org/pypy/pypy3.12-v8.1.1-aarch64.tar.gz'; \
+			sha256='f1841c126cc6c55eac52832c59c54afd62960f8672fc7a25b872ee1756fdf5d7'; \
 			;; \
 		'i386') \
-			url='https://downloads.python.org/pypy/pypy3.12-v8.0.1-linux32.tar.gz'; \
-			sha256='aac46889fd2e85e522f5446256cd57167f91648c48d906d79eb593c812dbe55f'; \
+			url='https://downloads.python.org/pypy/pypy3.12-v8.1.1-linux32.tar.gz'; \
+			sha256='ed9106da2db85832a7b8ddbf9d164178f4f5b2da1b909616b8641be3bf7e6b9b'; \
 			;; \
 		*) echo >&2 "error: current architecture ($dpkgArch) does not have a corresponding PyPy $PYPY_VERSION binary release"; exit 1 ;; \
 	esac; \
