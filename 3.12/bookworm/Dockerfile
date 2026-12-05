@@ -22,7 +22,7 @@ ENV LANG C.UTF-8
 # ensure local pypy3 is preferred over distribution pypy3
 ENV PATH /opt/pypy/bin:$PATH
 
-# Python 3.12.16
+# Python 3.12.15
 ENV PYPY_VERSION 8.1.1
 
 RUN set -eux; \

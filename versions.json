@@ -79,7 +79,7 @@
     },
     "python": {
       "major": "3.12",
-      "version": "3.12.16"
+      "version": "3.12.15"
     },
     "variants": [
       "trixie",

@@ -44,7 +44,7 @@ RUN $url = 'https://download.microsoft.com/download/6/A/A/6AA4EDFF-645B-48C5-81C
 	\
 	Write-Host 'Complete.'
 
-# Python 3.12.16
+# Python 3.12.15
 ENV PYPY_VERSION 8.1.1
 
 RUN $url = 'https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip'; \
